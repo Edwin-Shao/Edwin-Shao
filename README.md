@@ -3,7 +3,7 @@
 I am a MRes student in Mechanical Engineering at the University of Nottingham Ningbo China, my research focuses on aerial robotics and control theory.
 
 <!-- status:start -->
-📍 Ningbo, China · 06:31 CST · 🌤️ +63°F
+📍 Ningbo, China · 15:50 CST · 🌦️ +78°F
 <!-- status:end -->
 
 
